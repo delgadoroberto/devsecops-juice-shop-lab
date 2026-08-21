@@ -315,9 +315,3 @@ See the LICENSE file for details.
 OWASP Juice Shop is intentionally vulnerable and is included exclusively for educational and security testing purposes.
 
 Do not deploy this application in production environments.
-
----
-
-## Author
-
-Developed as part of a personal DevSecOps portfolio focused on secure software development, CI/CD security automation, container security, and vulnerability management.
